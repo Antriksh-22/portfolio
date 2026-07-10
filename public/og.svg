@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1">
+      <stop offset="0" stop-color="#2a1710"/>
+      <stop offset=".55" stop-color="#7a2f1a"/>
+      <stop offset="1" stop-color="#d7a15f"/>
+    </linearGradient>
+    <pattern id="grain" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="3" r="1" fill="#fff" opacity=".08"/>
+      <circle cx="9" cy="8" r="1" fill="#000" opacity=".12"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#sky)"/>
+  <rect width="1200" height="630" fill="url(#grain)"/>
+  <path d="M0 470c160-80 250-45 360-90 140-57 252-140 420-86 122 39 240 17 420-76v412H0Z" fill="#1d130f" opacity=".88"/>
+  <path d="M110 150h980v330H110z" fill="none" stroke="#f1d39b" stroke-width="4" opacity=".8"/>
+  <text x="150" y="250" fill="#fff4db" font-family="Georgia, serif" font-size="78" font-weight="700">Antriksh Dubey</text>
+  <text x="154" y="320" fill="#f0c47f" font-family="Arial, sans-serif" font-size="34">AI/ML Engineer and Researcher</text>
+  <text x="154" y="380" fill="#fff4db" font-family="Arial, sans-serif" font-size="28">Multimodal AI, research datasets, RAG and responsible ML systems</text>
+</svg>

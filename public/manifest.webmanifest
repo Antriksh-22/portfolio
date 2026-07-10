@@ -1,0 +1,16 @@
+{
+  "name": "Antriksh Dubey Portfolio",
+  "short_name": "Antriksh",
+  "description": "AI/ML portfolio of Antriksh Dubey.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1f1710",
+  "theme_color": "#7a2f1a",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
